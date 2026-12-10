@@ -1,11 +1,63 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "elE_-v1M3IosNPuEwzgUtBbzal8",
-  "nextPageToken": "EAAaHlBUOkNESWlFRVUzTlRBM09VUkRNakU0TnpBek9UZw",
+  "etag": "z745NR9JPrEB51En1dNTbITd3UY",
+  "nextPageToken": "EAAaHlBUOkNESWlFREEyUkRVd016VTRRalZCTnpFek0wSQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "oXf4pQ2VuUJGcdyEyUxDp9iy-0c",
+      "etag": "rkL3L6HDoWugKIcDXl8dgoy0to8",
+      "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lk9Ka0RidWppZGFR",
+      "snippet": {
+        "publishedAt": "2026-12-09T12:00:37Z",
+        "channelId": "UCOqe4Zs5paYE5XAOiaGkwMw",
+        "title": "No basta con tener miedo de Dios - Juan Manuel Vaz",
+        "description": "✅ Puedes donar/ofrendar de forma voluntaria a la iglesia desde este enlace: https://www.paypal.com/donate?hosted_button_id=42TEW4LZ34KYG\n\n⚠️ Suscríbete, Activa las Notificaciones\n😁 COMPARTE el vídeo\n🙏 Deja un ME GUSTA\n 🙌  Deja un COMENTARIO\n\n🌐 https://iglesiacaminandoporfe.com",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/OJkDbujidaQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Iglesia Caminando Por Fe Barcelona",
+        "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OJkDbujidaQ"
+        },
+        "videoOwnerChannelTitle": "Iglesia Caminando Por Fe Barcelona ",
+        "videoOwnerChannelId": "UCOqe4Zs5paYE5XAOiaGkwMw"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "sTxyGrSzCM5peb-pPJl94ICv7R0",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lnl3NkIxRWlDMm1z",
       "snippet": {
         "publishedAt": "2026-12-06T12:00:42Z",
@@ -46,7 +98,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 0,
+        "position": 1,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "yw6B1EiC2ms"
@@ -57,7 +109,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8INl8GYqEVMyU1xDJ3PjTilYR78",
+      "etag": "cpOEVaZr4hat8pUv4UzUHsZdRIQ",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkF1YU85U2MwZWlj",
       "snippet": {
         "publishedAt": "2026-12-05T18:00:17Z",
@@ -93,7 +145,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 1,
+        "position": 2,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AuaO9Sc0eic"
@@ -104,7 +156,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3jbFHX28w3DRnNyicLC5AJI9NQs",
+      "etag": "XcIaHnWF9jFPhBlDFeBEH5tHAeQ",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjcyZXo3eEFDM1pv",
       "snippet": {
         "publishedAt": "2026-12-05T17:00:05Z",
@@ -140,7 +192,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 2,
+        "position": 3,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "72ez7xAC3Zo"
@@ -151,7 +203,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "m4zsYhLPsKIKW2Nf2jfaFt1w7EE",
+      "etag": "eAuRUY7CMHCDt65W6HDUdE-bDfQ",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlJnM3hGUGdmWEFN",
       "snippet": {
         "publishedAt": "2026-12-05T13:00:26Z",
@@ -187,7 +239,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 3,
+        "position": 4,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Rg3xFPgfXAM"
@@ -198,7 +250,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1DRp-ZKX5R_fUh8BRWQb1O6t8jU",
+      "etag": "YYN3aTkYC8ymgXeQ96gHCAzyDWo",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Ljc4dnJxNkt0Y1dB",
       "snippet": {
         "publishedAt": "2026-12-04T12:00:01Z",
@@ -234,7 +286,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 4,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "78vrq6KtcWA"
@@ -245,7 +297,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "iZprTl3ryAdpqqgYCYoSz7U3IVI",
+      "etag": "WonmiX8c24i2cw8VA08IBvhUqYM",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjBjQUpOd1NnaVRZ",
       "snippet": {
         "publishedAt": "2026-12-02T12:00:36Z",
@@ -286,7 +338,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 5,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0cAJNwSgiTY"
@@ -297,7 +349,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "DLliEO4CZXOZVIvR4VQ_d6p8Ir4",
+      "etag": "whDEBYzeB8AaUglyBHle0XJbNc0",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkRRZ1VDdGlXZzVn",
       "snippet": {
         "publishedAt": "2026-11-29T12:00:27Z",
@@ -338,7 +390,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 6,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DQgUCtiWg5g"
@@ -349,7 +401,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "bcIxuWNzQXGKUdXmQSya3HTfqO8",
+      "etag": "qQkoscCXRwhqiOiZgiIs76zRMUs",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnVUZmNqTUctTnpN",
       "snippet": {
         "publishedAt": "2026-11-27T12:00:25Z",
@@ -390,7 +442,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 7,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uTfcjMG-NzM"
@@ -401,7 +453,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-nQlfscCIAd0tJXpg4EYWU8SJm4",
+      "etag": "ebkB9eFUVuZUYl-v7r-S8NnocdM",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Llk1NjI1T1J1YkRF",
       "snippet": {
         "publishedAt": "2026-11-27T09:00:19Z",
@@ -442,7 +494,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 8,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Y5625ORubDE"
@@ -453,7 +505,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "DBE6OVyXUBcfPhEGC7qav1WywnA",
+      "etag": "OsZ73iXsFI75WqE6FTbkZ3QNEUI",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lnp1TzRVMWxJNXV3",
       "snippet": {
         "publishedAt": "2026-11-25T12:00:02Z",
@@ -489,7 +541,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 9,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "zuO4U1lI5uw"
@@ -500,7 +552,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "G1Sslv2gIkMpGetB8fta_hnZJlc",
+      "etag": "tOx_91sw2oAQkk2dKAmn3HEXtn4",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlNvSzFsNUc5QjBJ",
       "snippet": {
         "publishedAt": "2026-11-22T12:00:34Z",
@@ -536,7 +588,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 10,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SoK1l5G9B0I"
@@ -547,7 +599,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1Lq0YXo9oQtd0IKqZq5kS8FDtJg",
+      "etag": "RsEJ6G_zbOksfw3V_oSSDxb3cx8",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnJlS0FaTTFGbUNF",
       "snippet": {
         "publishedAt": "2026-11-20T12:00:30Z",
@@ -583,7 +635,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 11,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "reKAZM1FmCE"
@@ -594,7 +646,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Xd3xE3PUfbMoEVJu1Gse6S61Lgk",
+      "etag": "2AKB0L0mKz3a0RD7eYM8bET80F4",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjFyWm5zSTdnRmlB",
       "snippet": {
         "publishedAt": "2026-11-18T12:00:23Z",
@@ -635,7 +687,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 12,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "1rZnsI7gFiA"
@@ -646,7 +698,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "SGzvyTctwkVRtT7fEs_IrOmpTjI",
+      "etag": "BiKGU5AohbrWhfqF3p1orUKSwX0",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkUycnlPRjdmNnBR",
       "snippet": {
         "publishedAt": "2026-11-15T12:00:15Z",
@@ -687,7 +739,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 13,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "E2ryOF7f6pQ"
@@ -698,7 +750,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "SMPEe7NTB1OUYCljDsZqfSWieBY",
+      "etag": "b-pCB3CUsTFkXwQpWaRBBuY-eRE",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlYxTDNDaUdMZ1RB",
       "snippet": {
         "publishedAt": "2026-11-13T12:00:24Z",
@@ -739,7 +791,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 14,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "V1L3CiGLgTA"
@@ -750,7 +802,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "buihaMRCW57molW2puFpT_HZHww",
+      "etag": "mi-bBDDYpErt7GHCtILkM_V6FVs",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlVKdXgxcHBVRXZR",
       "snippet": {
         "publishedAt": "2026-11-11T12:00:07Z",
@@ -791,7 +843,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 15,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "UJux1ppUEvQ"
@@ -802,7 +854,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XTTO5qvEXffcC2viSAqJjyMQ1Z0",
+      "etag": "XlkFJojzyLj0--b69XqkFyAHIeY",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LmdtWmxhQWt3aFJR",
       "snippet": {
         "publishedAt": "2026-11-08T12:00:33Z",
@@ -838,7 +890,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 16,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "gmZlaAkwhRQ"
@@ -849,7 +901,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "FmBp2MioslC-wCs8EJ23qEJZhq0",
+      "etag": "RC5uleEDtcuAsGSSGgwJxbzhpOg",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Li1ZRWNpYk1PVktR",
       "snippet": {
         "publishedAt": "2026-11-07T12:00:38Z",
@@ -885,7 +937,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 17,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "-YEcibMOVKQ"
@@ -896,7 +948,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vhYzsPL-fxdU2vbZAX0nAxJ1wWU",
+      "etag": "dl_HJVZrlkv1e5AKCvPIVkjej5I",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lm9jR2FzcmljZHpJ",
       "snippet": {
         "publishedAt": "2026-11-06T12:00:39Z",
@@ -937,7 +989,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 18,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ocGasricdzI"
@@ -948,7 +1000,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "TN-EYKRAaznjwrVjNOxctIfcaCU",
+      "etag": "2AYPaymcMe6gQlHEwVMVtemCBWk",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LmtnWVktRU0tMExR",
       "snippet": {
         "publishedAt": "2026-11-04T12:00:13Z",
@@ -989,7 +1041,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 19,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kgYY-EM-0LQ"
@@ -1000,7 +1052,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "kjt_5-ltc3QPRa59f2rVw0do1jk",
+      "etag": "K42oVOq0PF5DsDuPwYUGeXTqIho",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkIwS2NKMWdEZEE4",
       "snippet": {
         "publishedAt": "2026-11-01T12:00:00Z",
@@ -1041,7 +1093,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 20,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "B0KcJ1gDdA8"
@@ -1052,7 +1104,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "KsYtfRz9C21pWE3s4WmKtySb1lA",
+      "etag": "uMhIZbG6eC-j4AYRdN7Z-0wNkyI",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnFLODFCVGNuWTJj",
       "snippet": {
         "publishedAt": "2026-10-31T12:00:26Z",
@@ -1093,7 +1145,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 21,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qK81BTcnY2c"
@@ -1104,7 +1156,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "q3VDKdZWKwSUaxqvXOYZ6iqKLCc",
+      "etag": "jNQ4CChjW4FjJ8Oh1deX8huSDRk",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lk1OWU1ucDNScE5j",
       "snippet": {
         "publishedAt": "2026-10-30T11:52:21Z",
@@ -1145,7 +1197,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 22,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MNYMnp3RpNc"
@@ -1156,7 +1208,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ykoAPMKZc0g5PxUzrVFRyExLeKM",
+      "etag": "RHi4io6Ch24rEr_xG12FyHrRuZo",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LmdRa3l0NkRkNXNz",
       "snippet": {
         "publishedAt": "2026-10-25T12:00:15Z",
@@ -1192,7 +1244,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 23,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "gQkyt6Dd5ss"
@@ -1203,7 +1255,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4wsTTWiFK8mfhaNw4CCFjlw5KDc",
+      "etag": "ypjp15Exw6cHxlGT4eejCydTB4c",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjRrdjlpZTJ4eUY4",
       "snippet": {
         "publishedAt": "2026-10-24T16:07:27Z",
@@ -1244,7 +1296,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 24,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "4kv9ie2xyF8"
@@ -1255,7 +1307,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0luv8OgSqmU9UtKUejtmI7EkuoY",
+      "etag": "Dp1uMqOCeFpQcndAXf7mKkQ9_YQ",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjNuSENYVkM1blEw",
       "snippet": {
         "publishedAt": "2026-10-23T11:00:20Z",
@@ -1291,7 +1343,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 25,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "3nHCXVC5nQ0"
@@ -1302,7 +1354,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Lq6zs-qrdO3G4tGf1rXCOMS-Tb0",
+      "etag": "l9T6ZNEkwplnNVYpYVljZ8_TTfE",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LllUbUlyclVMOWVr",
       "snippet": {
         "publishedAt": "2026-10-18T11:00:32Z",
@@ -1343,7 +1395,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 26,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YTmIrrUL9ek"
@@ -1354,7 +1406,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xfxYFMhVZN_4uCfd8jTzLJ1TeqI",
+      "etag": "d8aVziGMg_gfDhEdgpEdsVGMQuE",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkNjQnVFZUJwTk9r",
       "snippet": {
         "publishedAt": "2026-10-16T11:00:04Z",
@@ -1395,7 +1447,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 27,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CcBuEeBpNOk"
@@ -1406,7 +1458,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "pVpvNiTSKh7IKicRjLWJ--P8ax0",
+      "etag": "S9489qchItyRlbRYp61ypgdQAMw",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LndyYzMzV2RLTjlj",
       "snippet": {
         "publishedAt": "2026-10-14T11:00:13Z",
@@ -1447,7 +1499,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 28,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wrc33WdKN9c"
@@ -1458,7 +1510,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "OgL-PloMSrHSHOFS1VVTBploL2c",
+      "etag": "Ez-qo4Q1YUPCatRCksyzJ0I0Y2U",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjM4Nk9ZeWdlajZZ",
       "snippet": {
         "publishedAt": "2026-10-12T11:00:23Z",
@@ -1499,7 +1551,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 29,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "386OYygej6Y"
@@ -1510,7 +1562,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "njj8tJKK4Re3OV3J88QIrvmf3kc",
+      "etag": "K7F1gWhSPPLA2SHrWxMTxalI-pw",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkZGRkVTYXJkNGh3",
       "snippet": {
         "publishedAt": "2026-10-10T11:02:59Z",
@@ -1551,7 +1603,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 30,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FFFESard4hw"
@@ -1562,7 +1614,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Fhm-eve_rcvMURoFN5q16Qd1gno",
+      "etag": "xu3rIc8srteWuT2KwEyQQG-uXzE",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjRLNnI1RUdyZ2xN",
       "snippet": {
         "publishedAt": "2026-10-09T11:00:30Z",
@@ -1603,7 +1655,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 31,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "4K6r5EGrglM"
@@ -1614,7 +1666,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "RUAOPbdl5m0ktmwA14i3vvPVQ98",
+      "etag": "BPMLhRYrgKrSuqly-rl8gsN2xVo",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkVySV9uVE13M1dn",
       "snippet": {
         "publishedAt": "2026-10-02T11:00:27Z",
@@ -1655,7 +1707,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 32,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ErI_nTMw3Wg"
@@ -1666,7 +1718,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Xqx_Lt2NpLckUGdpRZ7kHCUEmiI",
+      "etag": "TH7NlJclS9MvrmYa5Lc_eWanwys",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LmFtV21LQ1FjeGM0",
       "snippet": {
         "publishedAt": "2026-09-30T11:00:34Z",
@@ -1707,7 +1759,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 33,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "amWmKCQcxc4"
@@ -1718,7 +1770,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XM6G3L26iaIjsuHV65bqRpQgbcM",
+      "etag": "kiGpdTnmHIasZhuILsje6ZM4SqY",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlZOblZoVi1NS193",
       "snippet": {
         "publishedAt": "2026-09-28T11:00:35Z",
@@ -1754,7 +1806,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 34,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "VNnVhV-MK_w"
@@ -1765,7 +1817,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cBq2Z8xiI0y8ISy2F05MlSo-NDQ",
+      "etag": "OrpKBLkH-Co_TGlug9WbgeToMT4",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnVIZFljUWE5dlF3",
       "snippet": {
         "publishedAt": "2026-09-27T11:00:29Z",
@@ -1801,7 +1853,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 35,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uHdYcQa9vQw"
@@ -1812,7 +1864,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "smPe4IEZKXOA5RhKUAiEZOhNw1U",
+      "etag": "OgBjed6lDQzgArx01jKcGgbfuxU",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnR2cnpSWDR4eTNj",
       "snippet": {
         "publishedAt": "2026-09-26T11:00:23Z",
@@ -1853,7 +1905,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 36,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tvrzRX4xy3c"
@@ -1864,7 +1916,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "orpaFpl4smTZN2zwY2NC8xSUeTc",
+      "etag": "698DuQCs_RAJ1OtUIiMHLBHJA5I",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LmNGaS1QeDAwZ0Qw",
       "snippet": {
         "publishedAt": "2026-09-23T11:00:12Z",
@@ -1905,7 +1957,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 37,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cFi-Px00gD0"
@@ -1916,7 +1968,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "AMlb5Fy6gg5EIFkr22rOXPOa2_s",
+      "etag": "nmjdtb2pGyN-w8RHlbQZiVh7348",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlpQNGEtQU0ydW5r",
       "snippet": {
         "publishedAt": "2026-09-19T11:00:36Z",
@@ -1957,7 +2009,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 38,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ZP4a-AM2unk"
@@ -1968,7 +2020,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "yfwFr7YPpFrwxx21EmvzZ0roDYs",
+      "etag": "s-4iFmnfYD6CINOAfu4fZis-t6E",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlJGQUZuUHp3VHNJ",
       "snippet": {
         "publishedAt": "2026-09-17T11:00:34Z",
@@ -2004,7 +2056,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 39,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "RFAFnPzwTsI"
@@ -2015,7 +2067,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "e_CU37MtsgDnK7XS74-JE7YT89E",
+      "etag": "vcDnU7MIwninE9nLLCJOir-LgPQ",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lk03dHF1QWRVbU5B",
       "snippet": {
         "publishedAt": "2026-09-16T13:54:32Z",
@@ -2056,7 +2108,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 40,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "M7tquAdUmNA"
@@ -2067,7 +2119,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JHPr08w5Gbd5r4zLL5eE3Bh-f9U",
+      "etag": "yYmKwhN1L2DdzOPlQw0opnXCkxw",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LlhFYzZ5RV9TWXhV",
       "snippet": {
         "publishedAt": "2026-09-12T14:37:49Z",
@@ -2103,7 +2155,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 41,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "XEc6yE_SYxU"
@@ -2114,7 +2166,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uOB2x247tYQwTn8gz8JBqaJ0vQY",
+      "etag": "pQWwnf26-dMJ4Mb8_Hczmm_uI5c",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lm1HdDZscVpfMnRn",
       "snippet": {
         "publishedAt": "2026-09-10T11:30:06Z",
@@ -2155,7 +2207,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 42,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "mGt6lqZ_2tg"
@@ -2166,7 +2218,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0BKQ0KTyhrbMK-d0K7jdSILzUsk",
+      "etag": "t4jrEE4PDhzHsyXwk-YrUAFJyZ4",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LnpxdXJOMVo3N0hJ",
       "snippet": {
         "publishedAt": "2026-09-08T11:00:03Z",
@@ -2207,7 +2259,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 43,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "zqurN1Z77HI"
@@ -2218,7 +2270,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "e18XrUt9-OWqwJ2g6yB8GwzWcDE",
+      "etag": "EJ5gGaOSzyI5sWXTriezkY3P57g",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LjZrM29YQkhjUmV3",
       "snippet": {
         "publishedAt": "2026-09-07T16:00:36Z",
@@ -2259,7 +2311,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 44,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "6k3oXBHcRew"
@@ -2270,7 +2322,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "SJgRhLfH3jpBVcMy6d9AwtGoLzw",
+      "etag": "juGvINScZuuibaHJNCQQ1gg0zE0",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lk81SjFDMVdSRzdJ",
       "snippet": {
         "publishedAt": "2026-09-06T18:58:00Z",
@@ -2311,7 +2363,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 45,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "O5J1C1WRG7I"
@@ -2322,7 +2374,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "h_AqzNbsDpTWgMu8r-w_9ZKv5h8",
+      "etag": "O5Tb4XYTbyXVP5XCPF7rMtofoB8",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LklFbTREb1paNkt3",
       "snippet": {
         "publishedAt": "2026-09-04T15:00:11Z",
@@ -2363,7 +2415,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 46,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "IEm4DoZZ6Kw"
@@ -2374,7 +2426,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "AWaJerHl4ngESHTyFtLKx3w8sIk",
+      "etag": "amSclYEW5B7s4wpqs27mjMiNmwg",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013LkpaZ1FLUVhtZktn",
       "snippet": {
         "publishedAt": "2026-09-02T21:17:08Z",
@@ -2410,7 +2462,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 47,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "JZgQKQXmfKg"
@@ -2421,7 +2473,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1KV82LRIjm4Igwf38bgYWMpKuCs",
+      "etag": "bFub60rr1W_EDOY_jXSVzg_LmNo",
       "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lk1NSDlYdmdZMU80",
       "snippet": {
         "publishedAt": "2026-09-02T21:16:09Z",
@@ -2462,7 +2514,7 @@
         },
         "channelTitle": "Iglesia Caminando Por Fe Barcelona",
         "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 48,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MMH9XvgY1O4"
@@ -2470,62 +2522,10 @@
         "videoOwnerChannelTitle": "Iglesia Caminando Por Fe Barcelona ",
         "videoOwnerChannelId": "UCOqe4Zs5paYE5XAOiaGkwMw"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ZetwcBM20s926pGepXLKbSQM3D4",
-      "id": "VVVPcWU0WnM1cGFZRTVYQU9pYUdrd013Lko3QUcyVHFOWl9Z",
-      "snippet": {
-        "publishedAt": "2026-09-01T09:26:33Z",
-        "channelId": "UCOqe4Zs5paYE5XAOiaGkwMw",
-        "title": "12 Motivos para Cantar al Señor - Juan Manuel Vaz",
-        "description": "✅ Puedes donar/ofrendar de forma voluntaria a la iglesia desde este enlace: https://www.paypal.com/donate?hosted_button_id=42TEW4LZ34KYG\n\n⚠️ Suscríbete, Activa las Notificaciones\n😁 COMPARTE el vídeo\n🙏 Deja un ME GUSTA\n 🙌  Deja un COMENTARIO\n\n🌐 https://iglesiacaminandoporfe.com",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/J7AG2TqNZ_Y/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Iglesia Caminando Por Fe Barcelona",
-        "playlistId": "UUOqe4Zs5paYE5XAOiaGkwMw",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "J7AG2TqNZ_Y"
-        },
-        "videoOwnerChannelTitle": "Iglesia Caminando Por Fe Barcelona ",
-        "videoOwnerChannelId": "UCOqe4Zs5paYE5XAOiaGkwMw"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 476,
+    "totalResults": 477,
     "resultsPerPage": 50
   }
 }
